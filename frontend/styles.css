@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: #0f1419;
+    color: #e6edf3;
+    line-height: 1.5;
+}
+
+.wrap {
+    max-width: 52rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 3rem;
+}
+
+.header h1 {
+    margin: 0 0 0.5rem;
+    font-size: 1.65rem;
+    font-weight: 600;
+}
+
+.lead {
+    margin: 0;
+    color: #8b949e;
+    font-size: 0.95rem;
+}
+
+code {
+    font-size: 0.9em;
+    background: #21262d;
+    padding: 0.15em 0.4em;
+    border-radius: 4px;
+}
+
+.card {
+    margin-top: 1.75rem;
+    padding: 1.25rem 1.5rem;
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+}
+
+.card h2 {
+    margin: 0 0 1rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #58a6ff;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.85rem;
+    color: #8b949e;
+}
+
+input[type="number"] {
+    padding: 0.45rem 0.6rem;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    background: #0d1117;
+    color: #e6edf3;
+    font-size: 1rem;
+}
+
+button {
+    cursor: pointer;
+    padding: 0.5rem 0.85rem;
+    border: 1px solid #388bfd;
+    border-radius: 6px;
+    background: #21262d;
+    color: #58a6ff;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+button:hover {
+    background: #30363d;
+}
+
+.out {
+    margin: 0;
+    padding: 1rem;
+    border-radius: 8px;
+    background: #0d1117;
+    border: 1px solid #21262d;
+    font-size: 0.8rem;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.out.muted {
+    color: #6e7681;
+}
+
+.out.ok {
+    color: #3fb950;
+}
+
+.out.err {
+    color: #f85149;
+}
+
+.footer {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #21262d;
+    font-size: 0.85rem;
+    color: #8b949e;
+}
+
+.footer strong {
+    color: #c9d1d9;
+}

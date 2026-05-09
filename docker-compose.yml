@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: .
+    container_name: flask_app_backend
+    expose:
+      - "5000"
+
+  frontend:
+    build: ./frontend
+    container_name: flask_app_frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend

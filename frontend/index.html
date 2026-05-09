@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask — панель</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="wrap">
+        <header class="header">
+            <h1>Flask в Docker Compose</h1>
+            <p class="lead">Запросы к API идут через Nginx (<code>/api/…</code>) к сервису <code>backend</code> внутри сети Compose.</p>
+        </header>
+
+        <section class="card">
+            <h2>Состояние</h2>
+            <div class="row">
+                <button type="button" id="btn-health">GET /api/health</button>
+                <button type="button" id="btn-info">GET /api/info</button>
+            </div>
+            <pre id="out-status" class="out muted">Нажмите кнопку выше.</pre>
+        </section>
+
+        <section class="card">
+            <h2>Калькулятор (маршруты Flask)</h2>
+            <div class="grid">
+                <label>a <input type="number" id="a" value="12"></label>
+                <label>b <input type="number" id="b" value="3"></label>
+            </div>
+            <div class="row wrap-btns">
+                <button type="button" data-op="add">add</button>
+                <button type="button" data-op="subtract">subtract</button>
+                <button type="button" data-op="multiply">multiply</button>
+                <button type="button" data-op="divide">divide</button>
+            </div>
+            <pre id="out-calc" class="out muted">Результат появится здесь.</pre>
+        </section>
+
+        <footer class="footer">
+            <p>Откройте в браузере: <strong>http://localhost:8080</strong> — бэкенд напрямую с хоста не проброшен.</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
