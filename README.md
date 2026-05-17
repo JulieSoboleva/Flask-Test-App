@@ -57,8 +57,30 @@ docker run --rm -p 5000:5000 flask-test-app
 | GET | `/subtract/<a>/<b>` | Разность |
 | GET | `/multiply/<a>/<b>` | Произведение |
 | GET | `/divide/<a>/<b>` | Частное (деление на ноль приведёт к ошибке) |
+| POST | `/log` | Приём логов с фронтенда и отправка в Loki (`{"message":"...","level":"INFO"}`) |
 
 Через Compose с фронтом те же пути доступны с префиксом `/api`, например: `http://localhost:8080/api/health`.
+
+## Логи в Grafana (один Dashboard)
+
+Backend и frontend пишут в Loki с общей меткой `service="flask-compose"`:
+
+| source | Откуда |
+|--------|--------|
+| `backend` | Маршруты Flask |
+| `frontend` | События в браузере (через `POST /api/log`) |
+
+Запросы в Grafana Explore:
+
+```logql
+{service="flask-compose"}
+{service="flask-compose", source="backend"}
+{service="flask-compose", source="frontend"}
+```
+
+На странице http://localhost:8080 есть панель «Логи» — локальный просмотр событий фронтенда.
+
+Пошаговое создание Dashboard в Grafana: **[GRAFANA_DASHBOARD.md](GRAFANA_DASHBOARD.md)**.
 
 ## Образ на Docker Hub
 

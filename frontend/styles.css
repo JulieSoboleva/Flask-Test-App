@@ -131,3 +131,69 @@ button:hover {
 .footer strong {
     color: #c9d1d9;
 }
+
+.hint {
+    margin: 0 0 0.75rem;
+    font-size: 0.85rem;
+    color: #8b949e;
+}
+
+.log-panel {
+    max-height: 14rem;
+    overflow-y: auto;
+    padding: 0.5rem;
+    border-radius: 8px;
+    background: #0d1117;
+    border: 1px solid #21262d;
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 0.75rem;
+}
+
+.log-line {
+    display: grid;
+    grid-template-columns: 4.5rem 4.5rem 3rem 1fr;
+    gap: 0.35rem;
+    padding: 0.25rem 0;
+    border-bottom: 1px solid #21262d;
+}
+
+.log-line:last-child {
+    border-bottom: none;
+}
+
+.log-time {
+    color: #6e7681;
+}
+
+.log-src {
+    color: #a371f7;
+    text-transform: uppercase;
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+
+.log-src-backend {
+    /* marker for backend lines if shown locally */
+}
+
+.log-lvl {
+    font-weight: 600;
+    font-size: 0.65rem;
+}
+
+.log-msg {
+    color: #c9d1d9;
+    word-break: break-word;
+}
+
+.log-info .log-lvl {
+    color: #58a6ff;
+}
+
+.log-warn .log-lvl {
+    color: #d29922;
+}
+
+.log-error .log-lvl {
+    color: #f85149;
+}

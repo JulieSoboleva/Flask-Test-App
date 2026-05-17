@@ -23,6 +23,15 @@
         </section>
 
         <section class="card">
+            <h2>Логи (frontend → Loki → Grafana)</h2>
+            <p class="hint">События с этой страницы уходят в Loki с меткой <code>source=frontend</code>, запросы API — с <code>source=backend</code>. В Grafana один Dashboard: <code>{service="flask-compose"}</code>.</p>
+            <div class="row">
+                <button type="button" id="btn-clear-logs">Очистить панель</button>
+            </div>
+            <div id="log-panel" class="log-panel"></div>
+        </section>
+
+        <section class="card">
             <h2>Калькулятор (маршруты Flask)</h2>
             <div class="grid">
                 <label>a <input type="number" id="a" value="12"></label>
@@ -41,6 +50,6 @@
             <p>Откройте в браузере: <strong>http://localhost:8080</strong> — бэкенд напрямую с хоста не проброшен.</p>
         </footer>
     </div>
-    <script src="app.js"></script>
+    <script src="app.js?v=3"></script>
 </body>
 </html>
